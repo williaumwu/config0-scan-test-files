@@ -1,4 +1,4 @@
-desc: Automated-test workflow that composes the group1 run_terraform execgroup, the group0 resource_wrapper.sh script, and the vpc_substack subworkflow (cross-repo workflow fixture)
+desc: Automated-test workflow that composes the group1 run_terraform execgroup, the group0 resource_wrapper.sh script, and the vpc_substack child workflow (cross-repo workflow fixture)
 release: 0.1.0
 author: williaumwu <williaumwu@users.noreply.github.com>
 license: GPL-3.0

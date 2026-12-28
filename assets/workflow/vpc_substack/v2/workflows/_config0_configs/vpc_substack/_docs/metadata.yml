@@ -1,4 +1,4 @@
-desc: Automated-test subworkflow fixture pulled in by run_test_stack via add_subworkflow (cross-repo subworkflow fixture)
+desc: Automated-test child workflow fixture pulled in by run_test_stack via add_subworkflow (cross-repo child workflow fixture)
 release: 0.1.0
 author: williaumwu <williaumwu@users.noreply.github.com>
 license: GPL-3.0
